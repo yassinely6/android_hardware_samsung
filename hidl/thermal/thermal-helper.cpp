@@ -545,7 +545,7 @@ bool ThermalHelper::fillCurrentCoolingDevices(bool filterType, CoolingType type,
         }
     }
     *cooling_devices = ret;
-    return ret.size() > 0;
+    return true;
 }
 
 bool ThermalHelper::fillCpuUsages(hidl_vec<CpuUsage> *cpu_usages) const {
